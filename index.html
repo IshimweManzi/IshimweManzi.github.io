@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBARARA Tech Solution! | Business Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;0,800;1,600;1,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a class="brand" href="#home">MBARARA Tech Solution!</a>
+
+            <button class="menu-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#quote">Quote</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-toggle-btn" class="theme-button" type="button">Dark Mode</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">Kigali, RWANDA Digital Business.</p><br>
+                <h1>MBARARA <p>TECH SOLUTION</p></h1>
+                <p>--------------- Transforming Your Idea Into Reality --------------- <br><br><br><br>
+                    MBARARA Tech Solution! provides graphic design, web development,
+                    IT support, branding, maintenance, and project management services
+                    for shops, schools, startups, and service providers.
+                </p>
+                <!-- <div class="hero-actions">
+                    <a class="button primary-button" href="#services">Explore Services</a>
+                    <a class="button secondary-button" href="#quote">Estimate a Project</a>
+                </div>
+                <div class="trust-strip" aria-label="Business strengths">
+                    <span>Fast planning</span>
+                    <span>Mobile first</span>
+                    <span>Clear pricing</span>
+                </div> -->
+            </div>
+
+            <div class="hero-panel">
+                <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=900&q=80" alt="Business team discussing a digital project">
+                <div class="hero-stats">
+                    <div>
+                        <strong>6</strong>
+                        <span>Core Services</span>
+                    </div>
+                    <div>
+                        <strong>24h</strong>
+                        <span>Response Time</span>
+                    </div>
+                    <div>
+                        <strong>100%</strong>
+                        <span>Client Focus</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="section-heading">
+                <h5><p class="eyebrow">About Us</p></h5>
+                <h2>A friendly studio for businesses taking their next digital step.</h2>
+            </div>
+
+            <div class="about-grid">
+                <div><br><br>
+                    <p>
+                        MBARARA Tech Solution! is a modern business concept created by
+                        Ulrich Boris ISHIMWE MANZI. The company supports entrepreneurs,
+                        schools, shops, and local organizations that need a stronger online
+                        presence.
+                    </p><br>
+                    <p>
+                        Our approach is practical: understand the client, design a clear
+                        solution, and deliver work that is easy to use on phones, tablets,
+                        and desktop computers.
+                    </p>
+                </div>
+
+                <ul class="values-list">
+                    <li><strong>Listen first:</strong> We learn the business before designing.</li>
+                    <li><strong>Design clearly:</strong> Graphics and pages communicate fast.</li>
+                    <li><strong>Build mobile first:</strong> Pages feel natural on phones.</li>
+                    <li><strong>Support calmly:</strong> IT help, updates, and maintenance are easy to request.</li>
+                    <li><strong>Manage projects:</strong> Timelines, tasks, and delivery stay organized.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section services-section" id="services">
+            <div class="section-heading">
+                <h5><p class="eyebrow">Services</p></h5>
+                <h2>Choose one service or combine them into a complete business package.</h2>
+            </div>
+
+            <div class="filter-controls" aria-label="Service filter">
+                <button class="filter-button active" type="button" data-filter="all">All</button>
+                <button class="filter-button" type="button" data-filter="web">Web</button>
+                <button class="filter-button" type="button" data-filter="design">Design</button>
+                <button class="filter-button" type="button" data-filter="brand">Branding</button>
+                <button class="filter-button" type="button" data-filter="support">Support</button>
+                <button class="filter-button" type="button" data-filter="maintenance">Maintenance</button>
+                <button class="filter-button" type="button" data-filter="management">Management</button>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=700&q=80" alt="Website design workspace">
+                    <div>
+                        <h3>Website Design</h3>
+                        <p>Modern business pages with strong structure, clear sections, and professional styling.</p>
+                        <span class="service-tag">From RWF 180,000</span>
+                    </div>
+                </article>
+
+                <article class="service-card" data-category="design">
+                    <img src="https://images.unsplash.com/photo-1626785774625-ddcddc3445e9?auto=format&fit=crop&w=700&q=80" alt="Graphic designer working on visual layouts">
+                    <div>
+                        <h3>Graphic Design</h3>
+                        <p>Posters, flyers, social media graphics, and promotional materials for business marketing.</p>
+                        <span class="service-tag">From RWF 45,000</span>
+                    </div>
+                </article>
+
+                <article class="service-card" data-category="brand">
+                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=700&q=80" alt="Brand design tools on a desk">
+                    <div>
+                        <h3>Branding</h3>
+                        <p>Logo direction, colors, typography, and business visuals that make a company memorable.</p>
+                        <span class="service-tag">From RWF 90,000</span>
+                    </div>
+                </article>
+
+                <article class="service-card" data-category="support">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="Technology support dashboard">
+                    <div>
+                        <h3>IT Support</h3>
+                        <p>Friendly help with computer setup, software guidance, basic troubleshooting, and online tools.</p>
+                        <span class="service-tag">Monthly plans</span>
+                    </div>
+                </article>
+
+                <article class="service-card" data-category="maintenance">
+                    <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&w=700&q=80" alt="Developer maintaining a website on a laptop">
+                    <div>
+                        <h3>Maintenance Services</h3>
+                        <p>Regular website updates, content changes, backups, performance checks, and small fixes.</p>
+                        <span class="service-tag">From RWF 50,000/month</span>
+                    </div>
+                </article>
+
+                <article class="service-card" data-category="management">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80" alt="Team planning a project with notes and laptops">
+                    <div>
+                        <h3>Project Management</h3>
+                        <p>Planning, task tracking, timelines, coordination, and delivery support for digital projects.</p>
+                        <span class="service-tag">From RWF 120,000</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section why-section">
+            <div class="section-heading">
+                <h5><p class="eyebrow">Why Choose Us</p></h5>
+                <h2>Focused service for real business goals.</h2>
+            </div>
+
+            <div class="feature-grid">
+                <article>
+                    <span class="feature-number">01</span>
+                    <h3>Responsive Design</h3>
+                    <p>Your website works smoothly on mobile and desktop screens.</p>
+                </article>
+                <article>
+                    <span class="feature-number">02</span>
+                    <h3>Clean Code</h3>
+                    <p>Files are organized into HTML, CSS, and JavaScript for easy maintenance.</p>
+                </article>
+                <article>
+                    <span class="feature-number">03</span>
+                    <h3>Clear Communication</h3>
+                    <p>Every section explains what the business offers and how customers can act.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section quote-section" id="quote">
+            <div class="section-heading">
+                <h5><p class="eyebrow">Quick Quote</p></h5>
+                <h2>Estimate a starter budget in a few clicks.</h2>
+            </div>
+
+            <div class="quote-grid">
+                <form class="quote-card" id="quote-form">
+                    <label for="project-type">Project Type</label>
+                    <select id="project-type" name="project-type">
+                    <option value="180000">Business Website</option>
+                        <option value="45000">Graphic Design</option>
+                        <option value="90000">Branding</option>
+                        <option value="70000">IT Support</option>
+                        <option value="50000">Maintenance Services</option>
+                        <option value="120000">Project Management</option>
+                        <option value="380000">Complete Business Package</option>
+                    </select>
+
+                    <label for="page-count">Number of Pages</label>
+                    <input id="page-count" name="page-count" type="range" min="1" max="8" value="4">
+                    <div class="range-row">
+                        <span id="page-count-label">4 pages</span>
+                        <span>RWF 25,000 per extra page</span>
+                    </div>
+
+                    <label class="checkbox-row">
+                        <input id="support-plan" type="checkbox">
+                        Add first month support
+                    </label>
+                </form>
+
+                <div class="quote-result" aria-live="polite">
+                    <p>Estimated Starter Budget</p>
+                    <strong id="quote-total">RWF 255,000</strong>
+                    <span>This is a classroom estimate. Final pricing depends on real project details.</span>
+                    <a class="button primary-button" href="#contact">Send Request</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section faq-section">
+            <div class="section-heading">
+                <h5><p class="eyebrow">Questions</p></h5>
+                <h2>Helpful answers before you contact us.</h2>
+            </div>
+
+            <div class="faq-list">
+                <button class="faq-question" type="button" aria-expanded="false">
+                    How long does a small business website take?
+                </button>
+                <div class="faq-answer">
+                    <p>A simple website can be planned, designed, and prepared in about one week when the content is ready.</p>
+                </div>
+
+                <button class="faq-question" type="button" aria-expanded="false">
+                    Can the website work on mobile phones?
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. The layout uses responsive CSS so the website adapts to phone, tablet, and desktop screens.</p>
+                </div>
+
+                <button class="faq-question" type="button" aria-expanded="false">
+                    What makes this website interactive?
+                </button>
+                <div class="faq-answer">
+                    <p>It includes a mobile menu, theme switcher, service filter, quote estimator, FAQ accordion, and form response.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <h5><p class="eyebrow">Contact</p></h5>
+                <h2>Tell us about your next project.</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>Business Information</h3>
+                    <p><strong>Location:</strong> Kigali, Rwanda</p>
+                    <p><strong>Email:</strong> ishimwemanziukrich5k@gmail.com</p>
+                    <p><strong>Phone:</strong> +250 783 551 504 | +250 793 666 480</p><br>
+                    <a href="https://nit.co.rw/" target="_blank" rel="noopener">Visit NIT Website</a>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <label for="name">Full Name</label>
+                    <input id="name" name="name" type="text" placeholder="Enter your name" required>
+
+                    <label for="email">Email Address</label>
+                    <input id="email" name="email" type="email" placeholder="name@example.com" required>
+
+                    <label for="service">Service Needed</label>
+                    <select id="service" name="service" required>
+                        <option value="">Choose a service</option>
+                        <option value="Website Design">Website Design</option>
+                        <option value="Graphic Design">Graphic Design</option>
+                        <option value="Branding">Branding</option>
+                        <option value="IT Support">IT Support</option>
+                        <option value="Maintenance Services">Maintenance Services</option>
+                        <option value="Project Management">Project Management</option>
+                        <option value="Complete Business Package">Complete Business Package</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+                    <button class="button primary-button" type="submit">Send Message</button>
+                    <p class="form-status" id="form-status" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 MBARARA Tech Solution! Designed by Ulrich Boris ISHIMWE MANZI.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
